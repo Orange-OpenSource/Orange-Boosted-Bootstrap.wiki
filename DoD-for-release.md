@@ -2,6 +2,12 @@
 - [ ] Run compilers;
 - [ ] Run tests;
 - [ ] Check documentation site: examples and contents;
+- [ ] Test cross-browser compatibility locally and with [BrowserStack](https://www.browserstack.com/):
+  - Firefox ESR
+  - IE11
+  - Latest Edge, Chrome, Firefox, Safari
+  - iOS Safari
+  - Chrome & Firefox on Android
 - [ ] Including RTL mode;
 - [ ] Ask for reviews and accessibility testing;
 - [ ] Prepare changelog (give a try to [Conventionnal Changelog](https://github.com/conventional-changelog/conventional-changelog)) — and probably maintain [a ship list (eg for v4.4.0)](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/226);
