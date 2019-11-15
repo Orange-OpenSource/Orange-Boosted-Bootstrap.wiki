@@ -1,0 +1,8 @@
+- [ ] Run linters;
+- [ ] Run compilers;
+- [ ] Run tests;
+- [ ] Check documentation site: examples and contents;
+- [ ] Including RTL mode;
+- [ ] Ask for reviews and accessibility testing;
+- [ ] Prepare changelog (give a try to [Conventionnal Changelog](https://github.com/conventional-changelog/conventional-changelog)) — and probably maintain [a ship list (eg for v4.4.0)](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/226);
+- [ ] Bump version number and publish on package managers.
