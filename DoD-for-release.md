@@ -16,7 +16,7 @@
   - and probably maintain [a ship list (eg for v4.4.0)](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/226)
 - [ ] `npm run release` to compile dist, bump version number, update SRI hashes in doc and package the release
 - [ ] commit and push with a `chore(release)` commit message
-- [ ] merge (on `v4-dev` for now) without merge commit
+- [ ] merge (on `v4-dev` for now)
 - [ ] tag your version
 - [ ] [create a GitHub release](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/releases/new):
   - attach zip file
