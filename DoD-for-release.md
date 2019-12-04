@@ -19,8 +19,11 @@
 - [ ] commit and push with a `chore(release)` commit message
 - [ ] merge (on `v4-dev` for now) without merge commit
 - [ ] tag your version
-- [ ] `npm pack` then `npm publish`
+- [ ] [create a GitHub release](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/releases/new):
+  - attach zip file
+  - paste CHANGELOG in the release's description
 - [ ] push documentation on `gh-pages`
-- [ ] create a GitHub release and attach zip file
+  - ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/811#issuecomment-481250552))
+- [ ] `npm pack` then `npm publish`
 - [ ] publish on Nuget
-- [ ] check release on NPM, Nuget, Packagist…
+- [ ] check release on [NPM](https://www.npmjs.com/package/boosted), [Nuget](https://www.nuget.org/packages/boosted/), [Packagist](https://packagist.org/packages/orange-opensource/orange-boosted-bootstrap)…
