@@ -25,5 +25,6 @@
   - copy `_gh_pages/` top level **files** (`index.html`, `redirects.json`, `sitemap.xml`…) and `_gh_pages/docs/4.4` to the `gh-pages` branch
   - ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/811#issuecomment-481250552))
 - [ ] `npm pack` then `npm publish`
+  - if you are already logged in NPM (with a personnal account, for example), [you'd better use a repository scoped `.npmrc` file](https://stackoverflow.com/questions/30114166/how-to-have-multiple-npm-users-set-up-locally)
 - [ ] publish on Nuget
 - [ ] check release on [NPM](https://www.npmjs.com/package/boosted), [Nuget](https://www.nuget.org/packages/boosted/), [Packagist](https://packagist.org/packages/orange-opensource/orange-boosted-bootstrap)…
