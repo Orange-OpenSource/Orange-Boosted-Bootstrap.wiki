@@ -55,6 +55,8 @@ You'll then need to us'e the same commande using the `reject` mode instead of th
 git apply --reject --ignore-space-change --ignore-whitespace ../patch.patch --exclude=dist/* --exclude=js/dist/* --exclude=docs/dist/*
 ```
 
+This will result in modified files (those without conflicts) and reject files — with `.rej` extension — working the same way a conflict message. You then need to merge those, either manually or using your IDE.
+
 ## Commit your merge
 
 Since Boosted is not currently a fork, you won't have any merge commit. I suggest to format your commit message this way: `chore(merge v4-dev): patched commit → $last-commit` where `v4-dev` is the merged branch name and `$last-commit` the last merged commit's hash.
