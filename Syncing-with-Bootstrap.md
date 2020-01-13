@@ -47,6 +47,14 @@ git apply -3 --ignore-space-change --ignore-whitespace ../patch.patch --exclude=
 
 You should have conflicts, and you'll need to resolve them manually — using a GUI (like your IDE) will save you time and mental health.
 
+##### If you don't have conflicts
+
+You'll then need to us'e the same commande using the `reject` mode instead of the 3-points one.
+
+```shell
+git apply --reject --ignore-space-change --ignore-whitespace ../patch.patch --exclude=dist/* --exclude=js/dist/* --exclude=docs/dist/*
+```
+
 ## Commit your merge
 
 Since Boosted is not currently a fork, you won't have any merge commit. I suggest to format your commit message this way: `chore(merge v4-dev): patched commit → $last-commit` where `v4-dev` is the merged branch name and `$last-commit` the last merged commit's hash.
