@@ -10,11 +10,12 @@
   - Chrome & Firefox on Android
 - [ ] Including RTL mode;
 - [ ] Ask for reviews and accessibility testing;
+- [ ] `npm run release-version` to bump version number
+- [ ] `npm run release` to compile dist, update SRI hashes in doc and package the release
 - [ ] Prepare changelog:
   - install [Conventionnal Changelog](https://github.com/conventional-changelog/conventional-changelog) globally
   - `conventional-changelog -p angular -i CHANGELOG.md -s`
   - and probably maintain [a ship list (eg for v4.4.0)](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/226)
-- [ ] `npm run release` to compile dist, bump version number, update SRI hashes in doc and package the release
 - [ ] commit and push with a `chore(release)` commit message
 - [ ] merge (on `v4-dev` for now)
 - [ ] tag your version
