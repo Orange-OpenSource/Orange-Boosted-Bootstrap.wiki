@@ -1,0 +1,16 @@
+To ease our work, we use a few third-party services, either to test and deploy things or as a search engin in the documentation.
+
+## Github Action
+
+1. Coveralls: login via Github, so any @Orange-Opensource member with **sufficient access to this repo** should be able to configure Coveralls…
+2. BrowserStack: we have an **open source team account**, 8 team members (3 for now, on invites)
+3. Percy: login via Github, **free** organization for Boosted (5,000 screenshots/month & 10 team members — 2 for now).
+4. Mattermost: only requires to be administrator of targetted channel
+
+## Github App
+
+1. Netlify: login via Github, 4 team members already (could go to 100, on invites)
+
+## SaaS
+
+1. Algolia: no idea! @Lausselloic?
