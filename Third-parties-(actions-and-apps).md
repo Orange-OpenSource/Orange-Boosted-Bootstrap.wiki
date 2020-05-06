@@ -6,6 +6,7 @@ To ease our work, we use a few third-party services, either to test and deploy t
 2. BrowserStack: we have an **open source team account**, 8 team members (3 for now, on invites)
 3. Percy: login via Github, **free** organization for Boosted (5,000 screenshots/month & 10 team members — 2 for now).
 4. Mattermost: only requires to be administrator of targetted channel
+5. Bundlewatch: the `BUNDLEWATCH_ACCESS_TOKEN` secret is tight to my GitHub account
 
 ## Github App
 
