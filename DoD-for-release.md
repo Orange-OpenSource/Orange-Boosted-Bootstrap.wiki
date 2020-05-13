@@ -15,7 +15,9 @@
   - if bumping a minor or major version:
     - [ ] Manually change version_short in package.json
     - [ ] Add docs version to _data/docs-versions.yml
+    - [ ] Manually change `docs_version` in `_config.yml`
     - [ ] Update redirects in docs frontmatter
+    - [ ] Move docs to the new docs' subfolder?
 - [ ] `npm run release` to compile dist, update SRI hashes in doc and package the release
 - [ ] Prepare changelog:
   - install [Conventionnal Changelog](https://github.com/conventional-changelog/conventional-changelog) and `conventional-changelog-cli` globally
@@ -28,7 +30,7 @@
   - attach zip file
   - paste CHANGELOG in the release's description
 - [ ] publish documentation on `gh-pages`
-  - copy `_gh_pages/` top level **files** (`index.html`, `redirects.json`, `sitemap.xml`…) and `_gh_pages/docs/4.4` to the `gh-pages` branch
+  - copy `_gh_pages/` top level **files** (`index.html`, `redirects.json`, `sitemap.xml`…) and `_gh_pages/docs/4.5` to the `gh-pages` branch
   - ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/811#issuecomment-481250552))
   - [ ] when bumping minor version: ensure `dist` URLs in examples' HTML has changed
 - [ ] `npm pack` then `npm publish`
