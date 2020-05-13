@@ -12,6 +12,7 @@
 - [ ] Ask for reviews and accessibility testing;
 - [ ] [sync with Bootstrap](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/wiki/Syncing-with-Bootstrap)'s release and probably wait for it;
 - [ ] `npm run release-version $current_version $next_version` to bump version number
+  - [ ] when bumping minor version: ensure to change `dist` URLs in examples' HTML
 - [ ] `npm run release` to compile dist, update SRI hashes in doc and package the release
 - [ ] Prepare changelog:
   - install [Conventionnal Changelog](https://github.com/conventional-changelog/conventional-changelog) and `conventional-changelog-cli` globally
