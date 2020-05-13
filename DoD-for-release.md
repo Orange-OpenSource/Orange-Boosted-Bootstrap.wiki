@@ -29,8 +29,15 @@
 - [ ] [create a GitHub release](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/releases/new):
   - attach zip file
   - paste CHANGELOG in the release's description
-- [ ] publish documentation on `gh-pages`
-  - copy `_gh_pages/` top level **files** (`index.html`, `redirects.json`, `sitemap.xml`…) and `_gh_pages/docs/4.5` to the `gh-pages` branch
+- [ ] run `build/ship.sh x.x.x` to
+  - Pull the latest changes update new version numbers
+  - Compile CSS and JS
+  - Compress dist files
+  - Generate the hashes and update our config's cdn section
+  - Compile the docs with `JEKYLL_ENV=production`
+  - Copy-pasta built docs to `bs-docs`-named clone of Boosted, in `../bs-docs`.
+- [ ] publish documentation on `gh-pages`:
+  - copy `../bs-docs` to the `gh-pages` branch
   - ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/811#issuecomment-481250552))
   - [ ] when bumping minor version: ensure `dist` URLs in examples' HTML has changed
 - [ ] `npm pack` then `npm publish`
