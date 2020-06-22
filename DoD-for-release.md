@@ -35,7 +35,7 @@
   - Compile CSS and JS
   - Compress dist files
   - Generate the hashes and update our config's cdn section
-  - Compile the docs with `JEKYLL_ENV=production`
+  - Compile the docs with `JEKYLL_ENV=production` (for v4)
   - Copy-pasta built docs to `bs-docs`-named clone of Boosted.
 - [ ] publish documentation on `gh-pages`:
   - [ ] copy `../bs-docs` to the `gh-pages` branch
@@ -44,6 +44,7 @@
   - [ ] double-check everything before pushing, starting by searching for forgotten old version number occurences
 - [ ] `npm pack` then `npm publish`
   - if you are already logged in NPM (with a personnal account, for example), [you'd better use a repository scoped `.npmrc` file](https://stackoverflow.com/questions/30114166/how-to-have-multiple-npm-users-set-up-locally)
+  - if you're releasing a pre-release, use `--tag`, eg for v5-alpha1 `npm publish boosted-5.0.0-alpha1.tgz --tag next`
 - [ ] publish on Nuget
 - [ ] check release on [NPM](https://www.npmjs.com/package/boosted), [Nuget](https://www.nuget.org/packages/boosted/), [Packagist](https://packagist.org/packages/orange-opensource/orange-boosted-bootstrap)…
 - [ ] make an announcement in Plazza :tada:
