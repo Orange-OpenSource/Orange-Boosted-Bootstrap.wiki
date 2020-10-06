@@ -42,7 +42,7 @@ This should generate a `patch.patch` file in Bootstrap's parent directory.
 #### Then, in your Boosted repo
 
 ```shell
-git apply -3 --ignore-space-change --ignore-whitespace ../patch.patch --exclude=dist/* --exclude=js/dist/* --exclude=docs/dist/*
+git apply -3 --ignore-space-change --ignore-whitespace ../patch.patch --exclude=dist/ --exclude=js/dist/ --exclude=docs/dist/
 ```
 
 You should have conflicts, and you'll need to resolve them manually — using a GUI (like your IDE) will save you time and mental health.
@@ -52,7 +52,7 @@ You should have conflicts, and you'll need to resolve them manually — using a 
 You'll then need to us'e the same commande using the `reject` mode instead of the 3-points one.
 
 ```shell
-git apply --reject --ignore-space-change --ignore-whitespace ../patch.patch --exclude=dist/* --exclude=js/dist/* --exclude=docs/dist/*
+git apply --reject --ignore-space-change --ignore-whitespace ../patch.patch --exclude=dist/ --exclude=js/dist/ --exclude=docs/dist/
 ```
 
 This will result in modified files (those without conflicts) and reject files — with `.rej` extension — working the same way a conflict message. You then need to merge those, either manually or using your IDE.
