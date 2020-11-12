@@ -1,0 +1,14 @@
+First draft:
+
+- [ ] Should match specs (eg. either the Web UI Kit or any pattern from the WAI — or both…)
+- [ ] Docs added — maybe to Design Guidelines too
+- [ ] Run linters
+- [ ] Run compilers
+- [ ] Tests added for JS-side
+- [ ] Run tests
+- [ ] Cross-browser test:
+  - Firefox ESR
+  - Latest Edge, Chrome, Firefox, Safari
+  - iOS Safari
+  - Chrome & Firefox on Android
+- [ ] Commited with `feat(…): …` message
