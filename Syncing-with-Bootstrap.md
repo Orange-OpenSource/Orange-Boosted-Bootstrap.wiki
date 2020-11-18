@@ -65,3 +65,5 @@ find . -name "*.rej"
 ## Commit your merge
 
 Since Boosted is not currently a fork, you won't have any merge commit. I suggest to format your commit message this way: `chore(merge v4-dev): patched commit → $last-commit` where `v4-dev` is the merged branch name and `$last-commit` the last merged commit's hash.
+
+Before commiting, **ensure that you updated Boosted customizations accordingly to latest Bootstrap changes** (docs, custom docs, custom components, custom examples, etc.).
