@@ -8,11 +8,13 @@ The script is the following, to add to your `.bashrc` or `.zshrc`:
 function togglehelvetica() {
     if [ -e "$HOME/.local/share/fonts/HelvNeue75_W1G.tff" ]
     then
+	echo "Uninstalling Helvetica Neue…"
         sudo mv "$HOME/.local/share/fonts/HelvNeue{35,45,55,65,75}_W1G.ttf" "$HOME/Téléchargements/Helvetica/"
         sudo fc-cache -f -v
         sudo fc-list | grep "HelvNeue"
         echo "Helvetica Neue is off again."
     else
+	echo "Installing Helvetica Neue…"
 	sudo mv "$HOME/Téléchargements/Helvetica/*.ttf" "$HOME/.local/share/fonts/"
         sudo fc-cache -f -v
         sudo fc-list | grep "HelvNeue"
