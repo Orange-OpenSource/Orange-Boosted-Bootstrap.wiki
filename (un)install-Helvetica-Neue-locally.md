@@ -6,24 +6,28 @@ The script is the following, to add to your `.bashrc` or `.zshrc`:
 
 ```sh
 function togglehelvetica() {
-    if [ -e ~/Téléchargements/Helvetica/HelvNeue75_W1G.ttf ]
+    if [ -e "$HOME/.local/share/fonts/HelvNeue75_W1G.tff" ]
     then
-        mv ~/Téléchargements/Helvetica/HelvNeue*.ttf ~/.local/share/fonts/
-        echo "Clearing font cache…"
-        fc-cache -f
-        echo "Checking… You should see a few Helvetica styles listed below:"
-        fc-list : family | grep "Helvetica"
-        echo "Helvetica Neue is installed again."
-    else
-        mv ~/.local/share/fonts/HelvNeue*.ttf ~/Téléchargements/Helvetica/
-        echo "Clearing font cache…"
-        fc-cache -f
-        echo "Checking… Should confirm Helvetica is off."
-        fc-list : family | grep "Helvetica"
+        sudo mv "$HOME/.local/share/fonts/HelvNeue{35,45,55,65,75}_W1G.ttf" "$HOME/Téléchargements/Helvetica/"
+        sudo fc-cache -f -v
+        sudo fc-list | grep "HelvNeue"
         echo "Helvetica Neue is off again."
+    else
+	sudo mv "$HOME/Téléchargements/Helvetica/*.ttf" "$HOME/.local/share/fonts/"
+        sudo fc-cache -f -v
+        sudo fc-list | grep "HelvNeue"
+        echo "Helvetica Neue is installed again."
     fi
 }
 ```
 
 You may then use `togglehelvetica` in your terminal to install or uninstall Helvetica Neue.
+
+## To-do
+
+- [ ] check for all files instead of a single one;
+- [ ] make path overridable as an argument.
+
+Any other ideas are welcome :)
+
 
