@@ -12,3 +12,4 @@ First draft:
   - iOS Safari
   - Chrome & Firefox on Android
 - [ ] Commited with `feat(…): …` message
+- [ ] Mention it in your Ship List
