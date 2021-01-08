@@ -35,7 +35,7 @@
   - Compile CSS and JS
   - Compress dist files
   - Generate the hashes and update our config's cdn section
-  - Compile the docs with `JEKYLL_ENV=production` (for v4)
+  - Compile the docs
   - Copy-pasta built docs to `bs-docs`-named clone of Boosted.
 - [ ] publish documentation on `gh-pages`:
   - [ ] copy `../bs-docs` to the `gh-pages` branch
