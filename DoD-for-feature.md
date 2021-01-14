@@ -12,4 +12,4 @@ First draft:
   - iOS Safari
   - Chrome & Firefox on Android
 - [ ] Commited with `feat(…): …` message
-- [ ] Mention it in your Ship List
+- [ ] Mention it in Ship List and in Migration Guide (if `back-from-v4)
