@@ -1,7 +1,9 @@
 First draft:
 
 - [ ] Should match specs (eg. either the Web UI Kit or any pattern from the WAI — or both…)
-- [ ] Docs added — maybe to Design Guidelines too
+- [ ] Docs added:
+  - maybe to Design Guidelines too
+  - in Cheatsheet / Cheatsheet RTL examples
 - [ ] Run linters
 - [ ] Run compilers
 - [ ] Tests added for JS-side
@@ -12,4 +14,6 @@ First draft:
   - iOS Safari
   - Chrome & Firefox on Android
 - [ ] Commited with `feat(…): …` message
-- [ ] Mention it in Ship List and in Migration Guide (if `back-from-v4)
+- [ ] Mention it 
+  - in Ship List 
+  - in Migration Guide (if `back-from-v4`)
