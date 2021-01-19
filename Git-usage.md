@@ -32,3 +32,11 @@ Trying to keep things readable, here're a few advices:
 - if you have conflicts, please learn and use `git rebase` (maybe using its interactive mode). It's a good thing to master since it'll also allow you to revamp your history on your branch before merging, helping to keep your history as clear as possible.
 - ensure to only have atomic commits where possible: each commit should work standalone, meaning e.g. you shouldn't commit HTML, CSS, JS nor docs separately for a feature.
 - a good history allows to easily revert any feature, fix, or whatever at once.
+
+## States
+
+Obviously, main branches (ATM `v4-dev` and `v5-dev`) should always be stable and ready to release.
+
+While working on other branches, try to keep your branch stable at any commit—unless you're starting something over: in that case, ensure to open a draft PR while iterating, and only make it "Ready for review" when you're stable and almost done.
+
+Naturally, this also means you shouldn't merge anything that wouldn't be ready for release.
