@@ -19,6 +19,7 @@
     - [ ] Update redirects in docs frontmatter
     - [ ] Move docs to the new docs' subfolder?
     - [ ] Ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/1954))
+- [ ] if year changed recently, happy new year :tada: but please change © year in `.scss` main files (reboot, grid, utilities and main file) as well as in `NOTICE.txt`.
 - [ ] `npm run release` to compile dist, update SRI hashes in doc and package the release
 - [ ] Prepare changelog:
   - install [Conventionnal Changelog](https://github.com/conventional-changelog/conventional-changelog) and `conventional-changelog-cli` globally
