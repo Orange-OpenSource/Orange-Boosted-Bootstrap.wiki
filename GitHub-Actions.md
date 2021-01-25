@@ -7,7 +7,7 @@ git commit --allow-empty -m "chore(tests): trigger Github Actions"
 
 I recommend using this exact commit message to ease their identification.
 
-## Required checks bail earl
+## Required checks early bail
 
 Some checks are set as required to protect branches, but should not be triggered if related files are left unchanged. So instead of adding `paths` conditions for each workflow —which would prevent them from running albeit being required, so you'd get stuck with actions "waiting for statuses"— there're a few labels to set on your PR to make them bail early:
 
