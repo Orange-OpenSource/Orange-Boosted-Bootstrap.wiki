@@ -15,7 +15,7 @@ Some checks are set as required to protect branches, but should not be triggered
 - `skip:browserstack`, `skip:pa11y` and `skip:percy` will bail early their respective action,
 - `[skip ci]` and `[skip netlify]` in commit message [will prevent Netlify from deploying said commit](https://docs.netlify.com/site-deploys/manage-deploys/#skip-a-deploy).
 
-**These labels should not be used to ignore failing actions**. This is meant to decrease our ecological footprint by saving resources and power.
+**These labels should not be used to ignore failing actions**. This is meant to decrease our ecological footprint by saving resources and power, and get low on third-party apps with quota (namely Percy).
 
 GitHub does not allow to skip required checks if `paths` doesn't match, which is a shame. Alternatives to what I'v done here are:
 - use `paths` to completely prevent actions from starting: they'd get stuck as "waiting" but team members could still use their administrator privileges to merge.
