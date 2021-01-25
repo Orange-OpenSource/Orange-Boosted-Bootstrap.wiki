@@ -20,3 +20,4 @@ Some checks are set as required to protect branches, but should not be triggered
 GitHub does not allow to skip required checks if `paths` doesn't match, which is a shame. Alternatives to what I'v done here are:
 - use `paths` to completely prevent actions from starting: they'd get stuck as "waiting" but team members could still use their administrator privileges to merge.
 - add a doublon action with the same name but the opposite conditions— that will success every time. Mostly a hack.
+- use a branch naming convention (e.g. `ci/` or `chore/` would not trigger CI) by setting `branches-ignore:` rule everywhere— but I find this way more confusing.
