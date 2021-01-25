@@ -7,8 +7,16 @@ git commit --allow-empty -m "chore(tests): trigger Github Actions"
 
 I recommend using this exact commit message to ease their identification.
 
-## Required checks not triggered
+## Required checks bail earl
 
-Some checks are set as required to protect branches, but may not be triggered if related files are left unchanged. You'll need to use administrator privileges to merge branch.
+Some checks are set as required to protect branches, but should not be triggered if related files are left unchanged. So instead of adding `paths` conditions for each workflow —which would prevent them from running albeit being required, so you'd get stuck with actions "waiting for statuses"— there're a few labels to set on your PR to make them bail early:
 
-And please, please do not drop either the required status (it's a protection rule!) nor the `paths` option in `.yml` files for workflows (it's meant to save useless runs, meaning faster checks and less energy consumed).
+- `skip:ci` would bail early every actions,
+- `skip:browserstack`, `skip:pa11y` and `skip:percy` will bail early their respective action,
+- `[skip ci]` and `[skip netlify]` in commit message [will prevent Netlify from deploying said commit](https://docs.netlify.com/site-deploys/manage-deploys/#skip-a-deploy).
+
+**These labels should not be used to ignore failing actions**.
+
+GitHub does not allow to skip required checks if `paths` doesn't match, which is a shame. Alternatives to what I'v done here are:
+- use `paths` to completely prevent actions from starting: they'd get stuck as "waiting" but team members could still use their administrator privileges to merge.
+- add a doublon action with the same name but the opposite conditions— that will success every time. Mostly a hack.
