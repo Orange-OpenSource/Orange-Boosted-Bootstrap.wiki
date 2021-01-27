@@ -4,7 +4,7 @@ Boosted backlog is fed with three sources:
 3. Our own repository: issues, maintenance and evolution of our custom components or contents.
 
 We cannot really anticipate what's being done in Bootstrap, preventing us to define sprints. However we're able to:
-- estimate tasks coming from UI Kit and issues, using `effort:n` labels;
+- estimate tasks coming from UI Kit and issues, using `effort:n` labels — as a sidenote and after a few delivered features, `n` value is pretty much the same in days;
 - prioritize them based on a simple algorithm.
 
 ## Prioritization rules
