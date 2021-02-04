@@ -13,6 +13,7 @@ First draft:
   - Latest Edge, Chrome, Firefox, Safari
   - iOS Safari
   - Chrome & Firefox on Android
+- [ ] Clean up the branch using `rebase -i`
 - [ ] Commited with `feat(…): …` message
 - [ ] Mention it 
   - in Ship List 
