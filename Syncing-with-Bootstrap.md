@@ -1,6 +1,7 @@
 ## Pre-requisite
 
-1. [add Bootstrap's repository to your remote](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork).
+1. Fork Bootstrap (on your personal account);
+2. [add Bootstrap's repository to your remote](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork).
 
 Then you'll be able to sync your Boosted's repository.
 
