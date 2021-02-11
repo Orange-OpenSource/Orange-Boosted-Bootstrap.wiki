@@ -53,7 +53,7 @@ You should have conflicts, and you'll need to resolve them manually — using a 
 
 ##### If you don't have conflicts
 
-You'll then need to us'e the same commande using the `reject` mode instead of the 3-points one.
+You'll then need to use the same command using the `reject` mode instead of the 3-points one.
 
 ```shell
 git apply --reject --ignore-space-change --ignore-whitespace ../patch.patch --exclude=dist/ --exclude=js/dist/ --exclude=docs/dist/
