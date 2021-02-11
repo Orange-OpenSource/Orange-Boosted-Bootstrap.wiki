@@ -4,7 +4,7 @@
 - [ ] Check documentation site: examples and contents;
 - [ ] Test cross-browser compatibility locally and with [BrowserStack](https://www.browserstack.com/):
   - Firefox ESR
-  - IE11
+  - IE11 (v4 only)
   - Latest Edge, Chrome, Firefox, Safari
   - iOS Safari
   - Chrome & Firefox on Android
