@@ -32,6 +32,8 @@ To maintain Boosted at a higher frequency, you'll need to have your own Bootstra
 
 #### In your Bootstrap repo
 
+**Note**: arguments starting with `$` are variable, usually commit hashes.
+
 ```shell
 git fetch upstream
 git merge upstream/v4-dev
@@ -43,6 +45,7 @@ This should generate a `patch.patch` file in Bootstrap's parent directory.
 #### Then, in your Boosted repo
 
 ```shell
+git checkout -b chore/merge-v4-dev@$last-commit
 git apply -3 --ignore-space-change --ignore-whitespace ../patch.patch --exclude=dist/ --exclude=js/dist/ --exclude=docs/dist/
 ```
 
