@@ -5,6 +5,7 @@ First draft:
   - including the "Sass" part using `scss-docs` shortcode
   - in Design Guidelines probably
   - in Cheatsheet / Cheatsheet RTL examples
+- [ ] Check (and fix) RTL version
 - [ ] Run linters
 - [ ] Run compilers
 - [ ] Tests added for JS-side
