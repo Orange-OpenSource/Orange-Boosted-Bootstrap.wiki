@@ -19,4 +19,4 @@ First draft:
 - [ ] Commited with `feat(…): …` message
 - [ ] Mention it 
   - in Ship List 
-  - in Migration Guide (if `back-from-v4`)
+  - in Migration Guide (if `back-from-v4`): renamed variables, changes in markup requirement,  etc.
