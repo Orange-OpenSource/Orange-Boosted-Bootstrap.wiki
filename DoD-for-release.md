@@ -27,7 +27,7 @@
   - run `conventional-changelog -p angular -i CHANGELOG.md -s`
   - and probably maintain [a ship list (eg for v4.4.0)](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/226)
 - [ ] commit and push `dist` with a `chore(release)` commit message
-- [ ] merge (on `v4-dev` for now)
+- [ ] merge (on `v4-dev` or `v5-dev`)
 - [ ] tag your version, and push your tag
 - [ ] [create a GitHub release](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/releases/new):
   - attach zip file
@@ -40,7 +40,7 @@
   - Compile the docs
   - Copy-pasta built docs to `bs-docs`-named clone of Boosted.
 - [ ] publish documentation on `gh-pages`:
-  - [ ] copy `../bs-docs` to the `gh-pages` branch
+  - [ ] copy `../_site` (v5-dev) or `../bs-docs` (v4-dev) to the `gh-pages` branch
   - [ ] check every `index.html` used as redirections to be redirecting to the new release
   - [ ] when bumping minor version: ensure `dist` URLs in examples' HTML has changed
   - [ ] double-check everything before pushing, starting by searching for forgotten old version number occurences
