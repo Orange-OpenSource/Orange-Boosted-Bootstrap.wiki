@@ -1,6 +1,6 @@
 # Prerequisites
 * Have a windows environement
-* donwload `nuget.exe`
+* download `nuget.exe`
 * into `nuget/boosted.nuspec` and `nuget/boosted.saas.nuspec` check that `<version>` is correct and that `dependencies` versions are correct too
 * into `nuget/MyGet.ps1` uncomment line 2 and 3 to declare env sourcepath and executable path
 
