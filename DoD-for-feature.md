@@ -5,6 +5,7 @@ First draft:
   - including the "Sass" part using `scss-docs` shortcode
   - in Design Guidelines probably
   - in Cheatsheet / Cheatsheet RTL examples
+  - in /about/overview/#custom-components if it is a new Orange custom component
 - [ ] Check (and fix) RTL version
 - [ ] Run linters
 - [ ] Run compilers
