@@ -20,6 +20,7 @@
     - [ ] Move docs to the new docs' subfolder?
     - [ ] Ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/1954))
   - check wrong matches in `CHANGELOG.md`, and maybe `site/content/docs/<version>/migration.md`
+  - :warning: check the `package-lock.json` content, only "boosted" should have its version changed!
 - [ ] if year changed recently, happy new year :tada: but please change © year in `.scss` main files (reboot, grid, utilities and main file) as well as in `NOTICE.txt`.
 - [ ] `npm run release` to compile dist, update SRI hashes in doc and package the release
 - [ ] Prepare changelog:
