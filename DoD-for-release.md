@@ -32,7 +32,7 @@
 - [ ] [create a GitHub release](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/releases/new):
   - attach zip file
   - paste CHANGELOG / Ship list in the release's description
-- [ ] run `build/ship.sh x.x.x` to…
+- [ ] run `build/ship.sh x.x.x` to… (v4 only)
   - Pull the latest changes update new version numbers
   - Compile CSS and JS
   - Compress dist files
