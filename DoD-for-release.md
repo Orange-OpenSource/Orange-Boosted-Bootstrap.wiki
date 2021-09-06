@@ -12,12 +12,13 @@
 - [ ] Ask for reviews and accessibility testing;
 - [ ] [sync with Bootstrap](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/wiki/Syncing-with-Bootstrap)'s release and probably wait for it;
 - [ ] `npm run release-version $current_version $next_version` to bump version number
-  - if bumping a minor or major version:
+  - then, if bumping a minor or major version:
     - [ ] Manually change `version_short` in `package.json`
-    - [ ] Add docs version to `_data/docs-versions.yml`
-    - [ ] Manually change `docs_version` in `_config.yml`
+    - [ ] Add docs version to `site/data/docs-versions.yml`
+    - [ ] Manually change `docs_version` in `config.yml` and other references to the previous version
     - [ ] Update redirects in docs frontmatter
-    - [ ] Move docs to the new docs' subfolder?
+    - [ ] Move `_site/docs/5.x+1` to `site/content/docs/5.x+1` and remove `site/content/docs/5.x`
+    - [ ] Increment `site/static/docs/{version}` version
     - [ ] Ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/1954))
   - check wrong matches in `CHANGELOG.md`, and maybe `site/content/docs/<version>/migration.md`
   - :warning: check the `package-lock.json` content, only "boosted" should have its version changed!
