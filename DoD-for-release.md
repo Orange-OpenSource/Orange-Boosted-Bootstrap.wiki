@@ -16,7 +16,7 @@
     - [ ] Manually change `version_short` in `package.json`
     - [ ] Add docs version to `site/data/docs-versions.yml`
     - [ ] Manually change `docs_version` in `config.yml` and other references to the previous version
-    - [ ] Update redirects in docs frontmatter
+    - [ ] Update redirects in docs frontmatter (`site/content/docs/_index.html`?)
     - [ ] Move `_site/docs/5.x+1` to `site/content/docs/5.x+1` and remove `site/content/docs/5.x`
     - [ ] Increment `site/static/docs/{version}` version
     - [ ] Ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/1954))
