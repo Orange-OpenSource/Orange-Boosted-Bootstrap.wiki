@@ -19,6 +19,7 @@
     - [ ] Update redirects in docs frontmatter (`site/content/docs/_index.html`?)
     - [ ] Move `site/content/docs/5.x` to `site/content/docs/5.x+1`
     - [ ] Increment `site/static/docs/{version}` version
+    - [ ] Increment version in `nuget/boosted.nuspec`
     - [ ] Ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/1954))
   - check wrong matches in `CHANGELOG.md`, and maybe `site/content/docs/<version>/migration.md`
   - :warning: check the `package-lock.json` content, only "boosted" should have its version changed!
