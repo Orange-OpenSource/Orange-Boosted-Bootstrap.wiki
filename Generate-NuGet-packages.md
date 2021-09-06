@@ -5,7 +5,7 @@
 * into `nuget/MyGet.ps1` uncomment line 2 and 3 to declare env sourcepath and executable path
 
 # Generate `nupkg`
-* open `powershell`
+* open `powershell` (`pwsh`)
 * go to `boosted_folder/nuget`
 * run command `./Myget.ps1`
 
