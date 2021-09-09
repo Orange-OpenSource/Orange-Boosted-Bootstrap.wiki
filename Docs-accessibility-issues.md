@@ -1,4 +1,4 @@
-On `v5-dev`, pa11y-ci is configured to ignore a few things.
+On `main`, pa11y-ci is configured to ignore a few things.
 
 Here's a comprehensive list of ignored rules and elements, to discuss:
 
