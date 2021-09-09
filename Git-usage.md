@@ -35,7 +35,7 @@ Trying to keep things readable, here're a few advices:
 
 ## States
 
-Obviously, main branches (ATM `v4-dev` and `v5-dev`) should always be stable and ready to release.
+Obviously, main branches (ATM `v4-dev` and `main`) should always be stable and ready to release.
 
 While working on other branches, try to keep your branch stable at any commit—unless you're starting something over: in that case, ensure to open a draft PR while iterating, and only make it "Ready for review" when you're stable and almost done.
 
