@@ -11,7 +11,7 @@ To ease our work, we use a few third-party services, either to test and deploy t
 
 ## Github App
 
-1. **Netlify**: login via Github, 4 team members already (could go to 100, on invites).
+1. **Netlify**: login via Github, 7 team members already (could go to 100, on invites).
 
 ## SaaS
 
