@@ -24,6 +24,7 @@
   - check wrong matches in `CHANGELOG.md`, and maybe `site/content/docs/<version>/migration.md`
   - :warning: check the `package-lock.json` and `package.json` content, only "boosted" should have its version changed!
   - manually update the version in `nuget/boosted.nuspec` and `nuget/boosted.sass.nuspec`
+  - :warning: `site/content/docs/5.1/**/*.md` should not always be modified
 - [ ] if year changed recently, happy new year :tada: but please change © year in `.scss` main files (reboot, grid, utilities and main file) as well as in `NOTICE.txt`.
 - [ ] `npm run release` to compile dist, update SRI hashes in doc and package the release
 - [ ] Prepare changelog:
