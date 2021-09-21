@@ -5,7 +5,7 @@ As [mentionned in our DoD for release](https://github.com/Orange-OpenSource/Oran
 
 The minimum required is the following:
 ```sh
-<type>[optional scope]: <description>
+<type>(optional scope): <description>
 ```
 
 with `<type>` being one of those: `fix:`, `feat:`, `build:`, `chore:`, `ci:`, `docs:`, `style:`, `refactor:`, `perf:`, `test:`.
