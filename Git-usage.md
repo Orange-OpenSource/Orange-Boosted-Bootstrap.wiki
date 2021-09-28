@@ -5,12 +5,18 @@ As [mentionned in our DoD for release](https://github.com/Orange-OpenSource/Oran
 
 The minimum required is the following:
 ```sh
-<type>[optional scope]: <description>
+<type>(<optional scope>): <description> #<optional issue number>
 ```
 
 with `<type>` being one of those: `fix:`, `feat:`, `build:`, `chore:`, `ci:`, `docs:`, `style:`, `refactor:`, `perf:`, `test:`.
 
-`optional scope` is mandatory when you're working on Boosted components.
+`<optional scope>` is mandatory when you're working on Boosted components.
+`<optional issue number>` is optional. Issue number shall be indicated if existing.
+
+Exemples de messages de commit :
+- fix(orange navbar): change 1px border bottom color (#808)
+- feat(navbar): current item's border alignment after #252
+- chore(merge v4-dev): latest patched commit → 91d0a65
 
 
 ## Branch naming
