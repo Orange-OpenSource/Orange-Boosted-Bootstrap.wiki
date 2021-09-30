@@ -13,7 +13,7 @@ with `<type>` being one of those: `fix:`, `feat:`, `build:`, `chore:`, `ci:`, `d
 `<optional scope>` is mandatory when you're working on Boosted components.
 `<optional issue number>` is optional. Issue number shall be indicated if existing.
 
-Exemples de messages de commit :
+Examples of commit messages:
 - fix(orange navbar): change 1px border bottom color (#808)
 - feat(navbar): current item's border alignment after #252
 - chore(merge v4-dev): latest patched commit → 91d0a65
