@@ -11,6 +11,10 @@ Here's a comprehensive list of ignored rules and elements, to discuss:
 7. **Orange brand**: `select:disabled`, `[disabled] label` and `[disable + label]` for contrast issues (**brand** side), however [WCAG 2.1 does not require sufficient contrast for inactive elements](https://www.w3.org/TR/WCAG21/#contrast-minimum).
 8. `.modal` since it's flagged as `aria-hidden` containing interactive content: this is how the modal works…
 9. `.bd-example nav` is flagged too for the same reason, but it's meant to document `nav` usage, so…
+10. `.badge.rounded-pill.bg-info.text-white` is flagged waiting for https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/760 to be fixed.
+11. `.exclude-from-pa11y-analysis` is flagged to avoid an analysis of some Bootstrap examples not yet Orange-ified.
+12. `a.disabled` is flagged due to some errors in https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/pull/793/files (TODO: do some archeology and find the exact reason).
+13. `.form-check.form-switch` is flagged because of a possible error of Axe (see https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/pull/807#issuecomment-922788529)
 
 To maybe fine-tune our criterias, [pa11y's wiki has a comprehensive list of ignorable rules](https://github.com/pa11y/pa11y/wiki/HTML-CodeSniffer-Rules).
 
