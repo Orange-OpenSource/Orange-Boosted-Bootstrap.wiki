@@ -14,9 +14,10 @@ with `<type>` being one of those: `fix:`, `feat:`, `build:`, `chore:`, `ci:`, `d
 `<optional issue number>` is optional. Issue number shall be indicated if existing.
 
 Examples of commit messages:
-- fix(orange navbar): change 1px border bottom color (#808)
-- feat(navbar): current item's border alignment after #252
-- chore(merge v4-dev): latest patched commit → 91d0a65
+- `fix(orange navbar): change 1px border bottom color (#808)` when there is no issue for this bug
+- `fix(#303): modify the button alignment` when there is already an issue for this bug
+- `feat(navbar): current item's border alignment after #252`
+- `chore(merge v4-dev): latest patched commit → 91d0a65`
 
 
 ## Branch naming
