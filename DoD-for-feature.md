@@ -18,6 +18,4 @@ First draft:
   - Chrome & Firefox on Android
 - [ ] Clean up the branch using `rebase -i`
 - [ ] Commited with `feat(…): …` message
-- [ ] Mention it 
-  - in Ship List 
-  - in Migration Guide (if `back-from-v4`): renamed variables, changes in markup requirement,  etc.
+- [ ] Mention it in Migration Guide (if `back-from-v4`): renamed variables, changes in markup requirement,  etc.
