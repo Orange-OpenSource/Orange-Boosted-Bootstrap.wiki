@@ -24,7 +24,8 @@
 - [ ] Commited with `feat(…): …` message
 - [ ] Mention it in Migration Guide (if `back-from-v4`): renamed variables, changes in markup requirement,  etc.
 
-### Validation
+### Reviews
 
+- [ ] Code review
 - [ ] A11y review
 - [ ] Design review
