@@ -1,4 +1,4 @@
-First draft:
+## DoD
 
 - [ ] Should match specs (eg. either the Web UI Kit or any pattern from the WAI — or both…)
 - [ ] Docs added:
