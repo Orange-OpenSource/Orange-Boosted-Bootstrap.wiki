@@ -6,6 +6,7 @@ First draft:
   - in Cheatsheet / Cheatsheet RTL examples
   - in /about/overview/#custom-components if it is a new Orange custom component
   - in /gettings-started/introduction/#components if it is a new Orange custom component that requires JavaScript (and Popper)
+  - in /customize/overview#csps-and-embedded-svgs if it is a new Orange custom component that includes embedded SVGs in our CSS
 - [ ] Check (and fix) RTL version
 - [ ] Run linters
 - [ ] Run compilers
