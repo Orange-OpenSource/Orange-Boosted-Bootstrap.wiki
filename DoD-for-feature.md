@@ -1,5 +1,7 @@
 ## DoD
 
+### Development
+
 - [ ] Should match specs (eg. either the Web UI Kit or any pattern from the WAI — or both…)
 - [ ] Docs added:
   - including the "Sass" part using `scss-docs` shortcode
@@ -21,3 +23,8 @@
 - [ ] Clean up the branch using `rebase -i`
 - [ ] Commited with `feat(…): …` message
 - [ ] Mention it in Migration Guide (if `back-from-v4`): renamed variables, changes in markup requirement,  etc.
+
+### Validation
+
+- [ ] A11y review
+- [ ] Design review
