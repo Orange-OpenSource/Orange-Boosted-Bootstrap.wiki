@@ -10,6 +10,7 @@
   - in /gettings-started/introduction/#components if it is a new Orange custom component that requires JavaScript (and Popper)
   - in /customize/overview#csps-and-embedded-svgs if it is a new Orange custom component that includes embedded SVGs in our CSS
   - in /forms/validation/?#supported-elements if it is a new Orange custom component that is a form control
+  - in /forms/overview/ if it is a new Orange custom component that is a form control
 - [ ] Check (and fix) RTL version
 - [ ] Run linters
 - [ ] Run compilers
