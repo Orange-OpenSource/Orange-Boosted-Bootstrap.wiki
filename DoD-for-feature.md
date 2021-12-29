@@ -5,9 +5,8 @@
 - [ ] Should match specs (eg. either the Web UI Kit or any pattern from the WAI — or both…)
 - [ ] Docs added:
   - including the "Sass" part using `scss-docs` shortcode
-  - in Cheatsheet / Cheatsheet RTL examples
   - in /about/overview/#custom-components if it is a new Orange custom component
-  - in /gettings-started/introduction/#components if it is a new Orange custom component that requires JavaScript (and Popper)
+  - in /getting-started/introduction/#components if it is a new Orange custom component that requires JavaScript (and Popper)
   - in /customize/overview#csps-and-embedded-svgs if it is a new Orange custom component that includes embedded SVGs in our CSS
   - in /forms/validation/?#supported-elements if it is a new Orange custom component that is a form control
   - in /forms/overview/ if it is a new Orange custom component that is a form control
@@ -16,6 +15,8 @@
 - [ ] Run compilers
 - [ ] Tests added for JS-side
 - [ ] Run tests
+- [ ] Manually run BrowserStack test
+- [ ] Manually run Percy test
 - [ ] Cross-browser test:
   - Firefox ESR
   - Latest Edge, Chrome, Firefox, Safari
