@@ -32,6 +32,8 @@
   - run `conventional-changelog -p angular -i CHANGELOG.md -s`
   - and probably maintain [a ship list (eg for v4.4.0)](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/226)
 - [ ] commit and push `dist` with a `chore(release)` commit message
+- [ ] Chack for the Browserstack test
+- [ ] Check for the Percy test
 - [ ] merge (on `v4-dev` or `main`)
 - [ ] tag your version, and push your tag
 - [ ] [create a GitHub release](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/releases/new):
