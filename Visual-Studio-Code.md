@@ -1,6 +1,4 @@
-## Visual Studio Code extensions 
-
-Find below some extensions that can be useful in the project:
+## Extensions that can be useful
 
 - **Stylelint** - Official Stylelint extension for Visual Studio Code (https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint) to see live in your code files the lint rules that are not respected.  
   
