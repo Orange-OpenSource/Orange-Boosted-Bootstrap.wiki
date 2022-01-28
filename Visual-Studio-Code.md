@@ -1,4 +1,4 @@
-# Visual Studio Code extensions 
+## Visual Studio Code extensions 
 
 Find below some extensions that can be useful in the project:
 
