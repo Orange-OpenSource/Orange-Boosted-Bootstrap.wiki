@@ -17,9 +17,9 @@
     - [ ] Add docs version to `site/data/docs-versions.yml`
     - [ ] Manually change `docs_version` in `config.yml` and other references to the previous version
     - [ ] Update redirects in docs frontmatter (`site/content/docs/_index.html`?)
-    - [ ] Check aliases in Markdown files
     - [ ] Move `site/content/docs/5.x` to `site/content/docs/5.x+1`
     - [ ] Increment `site/static/docs/{version}` version
+    - [ ] Check all remaining `5.x` versions and replace with `5.x+1`
     - [ ] Increment version in `nuget/boosted.nuspec`
     - [ ] Ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/1954))
     - [ ] (Major version) Manually update the version in `nuget/boosted.nuspec` and `nuget/boosted.sass.nuspec`
