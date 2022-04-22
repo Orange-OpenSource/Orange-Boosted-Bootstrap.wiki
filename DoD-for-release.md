@@ -17,6 +17,7 @@
     - [ ] Add docs version to `site/data/docs-versions.yml`
     - [ ] Manually change `docs_version` in `config.yml` and other references to the previous version
     - [ ] Update redirects in docs frontmatter (`site/content/docs/_index.html`?)
+    - [ ] Check aliases in Markdown files
     - [ ] Move `site/content/docs/5.x` to `site/content/docs/5.x+1`
     - [ ] Increment `site/static/docs/{version}` version
     - [ ] Increment version in `nuget/boosted.nuspec`
