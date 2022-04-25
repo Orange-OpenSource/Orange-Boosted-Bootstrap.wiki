@@ -15,4 +15,4 @@ To ease our work, we use a few third-party services, either to test and deploy t
 
 ## SaaS
 
-1. **Algolia**: 3 members as of now → @LoicLaussel, @SylvainPigeard and myself @ffoodd
+1. **Algolia**: 2 members as of now → @LoicLaussel and @julien-deramond
