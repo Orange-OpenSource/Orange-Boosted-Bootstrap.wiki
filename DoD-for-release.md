@@ -21,7 +21,9 @@
     - [ ] Increment `site/static/docs/{version}` version
     - [ ] Check all remaining `5.x` versions and replace with `5.x+1`
     - [ ] Increment version in `nuget/boosted.nuspec`
-    - [ ] Ensure Algolia indexes new release content ([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/1954))
+    - [ ] Ensure Algolia indexes new release content
+       - ⚠️ Previous step won't work anymore: ~~([probably requires a PR](https://github.com/algolia/docsearch-configs/pull/1954))~~
+       - After v5.2.0, document here what's need to be done
     - [ ] (Major version) Manually update the version in `nuget/boosted.nuspec` and `nuget/boosted.sass.nuspec`
   - check wrong matches in `CHANGELOG.md`, and maybe `site/content/docs/<version>/migration.md`
   - :warning: check the `package-lock.json` and `package.json` content, only "boosted" should have its version changed!
