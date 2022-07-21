@@ -39,9 +39,6 @@
 - [ ] Manually run Percy test
 - [ ] merge (on `v4-dev` or `main`)
 - [ ] tag your version, and push your tag
-- [ ] [create a GitHub release](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/releases/new):
-  - attach zip file
-  - paste CHANGELOG / Ship list in the release's description
 - [ ] Pack and publish
   - `npm pack`
   - if you are already logged in NPM (with a personnal account, for example), [you'd better use a repository scoped `.npmrc` file](https://stackoverflow.com/questions/30114166/how-to-have-multiple-npm-users-set-up-locally)
@@ -56,4 +53,7 @@
   - [ ] check every `index.html` used as redirections to be redirecting to the new release
   - [ ] when bumping minor version: ensure `dist` URLs in examples' HTML has changed
   - [ ] double-check everything before pushing, starting by searching for forgotten old version number occurences
+- [ ] [create a GitHub release](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/releases/new):
+  - attach zip file
+  - paste CHANGELOG / Ship list in the release's description
 - [ ] make an announcement in Plazza :tada:
