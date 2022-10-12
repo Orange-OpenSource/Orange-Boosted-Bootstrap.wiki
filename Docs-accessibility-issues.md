@@ -11,10 +11,9 @@ Here's a comprehensive list of ignored rules and elements, to discuss:
 7. `.modal` since it's flagged as `aria-hidden` containing interactive content: this is how the modal works…
 8. `.bd-example nav` is flagged too for the same reason, but it's meant to document `nav` usage, so…
 9. `.badge.rounded-pill.bg-info.text-white` is flagged waiting for https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/issues/760 to be fixed.
-10. `.exclude-from-pa11y-analysis` is flagged to avoid an analysis of some Bootstrap examples not yet Orange-ified.
-11. `a.disabled` is flagged due to some errors in https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/pull/793/files (TODO: do some archeology and find the exact reason).
-12. `.form-check.form-switch` is flagged because of a possible error of Axe (see https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/pull/807#issuecomment-922788529)
-13. `.body > div.position-fixed:last-of-type` is flagged to fix what's in `site/layouts/_default/docs.html` > `<div class="position-fixed"><input type="text" tabindex="-1"></div>` (here to avoid a scrolling bug)
+10. `a.disabled` is flagged due to some errors in https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/pull/793/files (TODO: do some archeology and find the exact reason).
+11. `.form-check.form-switch` is flagged because of a possible error of Axe (see https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/pull/807#issuecomment-922788529)
+12. `.body > div.position-fixed:last-of-type` is flagged to fix what's in `site/layouts/_default/docs.html` > `<div class="position-fixed"><input type="text" tabindex="-1"></div>` (here to avoid a scrolling bug)
 
 To maybe fine-tune our criterias, [pa11y's wiki has a comprehensive list of ignorable rules](https://github.com/pa11y/pa11y/wiki/HTML-CodeSniffer-Rules).
 
