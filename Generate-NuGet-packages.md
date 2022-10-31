@@ -11,6 +11,7 @@
 
 ## For macOS users only
 
+* install Powershell with `brew install --cask powershell`
 * [install `nuget`](https://docs.microsoft.com/fr-fr/nuget/install-nuget-client-tools#macoslinux)
 * [install `mono`](https://www.mono-project.com/docs/about-mono/supported-platforms/macos/#installing-mono-on-macos)
 * modify `MyGet.ps1` (need some work here to have something close to the original file):
