@@ -20,7 +20,7 @@ Diagram representation of Boosted PRs workflow.
         State3: Review in progress (1)
         State3 --> State2
         State3 --> State4
-        State4: Review done (1)
+        State4: Approved (1)
         note left of State4
             Reviewer must approve the PR.
         end note
