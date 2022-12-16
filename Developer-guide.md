@@ -1,10 +1,11 @@
 This guide gathers good practices and elements that can help the developers to contribute to this project.
 
-<!--
 ## Reviews
 
-TODO: explain things about the mandatory reviews. Maybe link the PR workflow directly here.
--->
+Each pull request will be reviewed by:
+- 1 or 2 developers of the core team depending on the complexity
+- 1 designer if applicable
+- 1 accessibility expert if applicable
 
 ## Philosophy: Consistency
 
