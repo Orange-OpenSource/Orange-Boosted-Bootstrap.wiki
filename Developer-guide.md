@@ -1,0 +1,1 @@
+This guide gathers good practices and elements that can help the developers to contribute to this project.
