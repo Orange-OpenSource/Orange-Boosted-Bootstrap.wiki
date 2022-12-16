@@ -34,13 +34,12 @@ Based on the users' feedback, we are maintaining a detailed migration guide betw
 
 Most of the time, when new variables are added (CSS or Sass), it must be reflected in the documentation thanks to the `<code>scss-docs</code>` shortcode.
 
-<!--
-## New component
+## New components
 
-TODO
-<li>in <code>/about/overview/#custom-components</code> if it is a new Orange custom component</li>
-    <li>in <code>/getting-started/introduction/#components</code> if it is a new Orange custom component that requires JavaScript (and Popper)</li>
-    <li>in <code>/customize/overview#csps-and-embedded-svgs</code> if it is a new Orange custom component that includes embedded SVGs in our CSS</li>
-    <li>in <code>/forms/validation/?#supported-elements</code> if it is a new Orange custom component that is a form control</li>
-    <li>in <code>/forms/overview/</code> if it is a new Orange custom component that is a form control</li>
--->
+New components have their own docs pages, Sass files, JavaScript code and tests. But they can also be mentioned somewhere else in the documentation. Here is a list of places not to forget:
+
+* in `/about/overview/#custom-components` if it is an Orange custom component
+* in `/getting-started/introduction/#components` if it is a new Orange custom component that requires JavaScript (and Popper)
+* in `<code>/customize/overview#csps-and-embedded-svgs</code>` if it is a new Orange custom component that includes embedded SVGs in our CSS
+* in `<code>/forms/validation/?#supported-elements</code>` if it is a new Orange custom component that is a form control
+* in `<code>/forms/overview/</code>` if it is a new Orange custom component that is a form control
