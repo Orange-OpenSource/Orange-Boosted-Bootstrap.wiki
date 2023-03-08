@@ -26,8 +26,9 @@ Once the PR is approved by at least one member of the dev core team, it's now re
 - If there was an ["upcoming design review" label](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/labels/upcoming%20design%20review),
   - replace it with a ["ready for design review" label](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/labels/ready%20for%20design%20review)
   - create a card in the Design Board:
-    - with "Design >> {PR number}" as a title
+    - with "Dev. Design >> {PR number}" as a title
     - with the PR link in the description
+    - with "web" label at least, and "component"/"module" labels depending on the use cases
     - and affect it to the designers
     - if an a11y review must be done at the same time, also affect it to the a11y experts
 
