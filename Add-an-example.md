@@ -9,6 +9,9 @@ To add an example, please follow the steps :
   * Resize the image ([website](https://www.iloveimg.com/resize-image)):
     * A first time to 960x600, rename it `<EXAMPLE>@2x.png`
     * A second time to 480x300, rename it `<EXAMPLE>.png`
+  * Compress the images.
+    * Via [ILoveImg](https://iloveimg.com) for all pictures.
+    * Via [Oxipng](https://github.com/shssoichiro/oxipng) for `.png`s using `oxipng -omax -Z *.png`.
   * Place these renamed pictures in `site/static/docs/5.2/assets/img/examples/`
 
 That's it :tada:
