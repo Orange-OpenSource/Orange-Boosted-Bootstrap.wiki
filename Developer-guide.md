@@ -43,3 +43,7 @@ New components have their own docs pages, Sass files, JavaScript code and tests.
 * in `<code>/customize/overview#csps-and-embedded-svgs</code>` if it is a new Orange custom component that includes embedded SVGs in our CSS
 * in `<code>/forms/validation/?#supported-elements</code>` if it is a new Orange custom component that is a form control
 * in `<code>/forms/overview/</code>` if it is a new Orange custom component that is a form control
+
+## Documentation design
+
+A hidden URL is available in the documentation to check more easily some reusable elements of this documentation. It is available at `/docsref/` (e.g., https://main--boosted.netlify.app/docsref/).
