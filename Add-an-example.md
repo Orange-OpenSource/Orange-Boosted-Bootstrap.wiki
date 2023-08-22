@@ -12,6 +12,7 @@ To add an example, please follow the steps :
   * Compress the images.
     * Via [ILoveImg](https://iloveimg.com) for all pictures.
     * Via [Oxipng](https://github.com/shssoichiro/oxipng) for `.png`s using `oxipng -omax -Z *.png`.
+    * Via [jpegoptim](https://github.com/tjko/jpegoptim) for JPEG files (used upstream).
   * Place these renamed pictures in `site/static/docs/5.2/assets/img/examples/`
 
 That's it :tada:
