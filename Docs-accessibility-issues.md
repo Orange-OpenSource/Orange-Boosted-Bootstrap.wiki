@@ -44,9 +44,31 @@ Errors in http://localhost:9001/docs/5.2/utilities/text/:
    (html > body > div:nth-child(6) > main > div:nth-child(3) > div:nth-child(40) > div:nth-child(1) > a)
    <a href="#" class="text-decoration-none">This link has its text decorati...</a>
 ```
+</details>
+
+6. TODO for `.overflow-y-scroll, .overflow-y-auto, .overflow-x-scroll, .overflow-x-auto, .table-responsive`
+
+7. `fieldset.star-rating[disabled]` is flagged because of a pa11y error ([see a11y explanation](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/pull/2399#issuecomment-1852080138))
+
+<details><summary>Show more</summary>
+
+```sh
+Errors in http://localhost:9001/docs/5.3/forms/checks-radios/:
+
+ • ARIA hidden element must not contain focusable elements
+   (https://dequeuniversity.com/rules/axe/4.2/aria-hidden-focus?application=axeAPI)
+
+   (html > body > div:nth-child(6) > main > div:nth-child(3) >
+   div:nth-child(65) > div:nth-child(1) > form > fieldset)
+
+   <fieldset class="star-rating" disabled="" aria-hidden="true"> <legend
+   class="visually-hi...</fieldset>
+```
 
 </details>
 
-To maybe fine-tune our criterias, [pa11y's wiki has a comprehensive list of ignorable rules](https://github.com/pa11y/pa11y/wiki/HTML-CodeSniffer-Rules).
+## Enhancement idea
+
+To maybe fine-tune our criteria, [pa11y's wiki has a comprehensive list of ignorable rules](https://github.com/pa11y/pa11y/wiki/HTML-CodeSniffer-Rules).
 
 
