@@ -50,12 +50,4 @@ A hidden URL is available in the documentation to check more easily some reusabl
 
 ## Update provided skills
 
-Before each release we must update the `using-ouds-web` skill to be sure it includes all the documentation related to the release.
-Be careful, skills are directly installed from `main` branch of this Github repo, they are not released. The skill must therefore be updated just before the release and not with every feature merged on main.
-
-The update process is to use and Agent to update the skill. Currently the skill is updated thanks to `opencode` using the skills available in `.github/skills`.
-
-The prompt might looks like that :
-```
-The folder @skills/using-ouds-web contains a skill for AI agent of users of our library. Update the skill with what has been done in the last release of the library. You can find the changelog in @site/src/content/docs/getting-started/migration.mdx and the corresponding documentation of each items in @site/src/content/docs . Use all the most recent best practices for skill writing.
-```
+On each release we must add a new `using-ouds-web-<version>` folder in the https://github.com/Orange-OpenSource/ouds-web-skills repository. This is a copy of the content of the /skills folder which must be kept up to date with each library update like other parts of the documentation.
