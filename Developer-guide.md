@@ -50,4 +50,4 @@ A hidden URL is available in the documentation to check more easily some reusabl
 
 ## Update provided skills
 
-On each release we must add a new `using-ouds-web-<version>` folder in the https://github.com/Orange-OpenSource/ouds-web-skills repository. This is a copy of the content of the /skills folder which must be kept up to date with each library update like other parts of the documentation.
+On each release we must add a new `using-ouds-web-<version>` folder in the https://github.com/Orange-OpenSource/ouds-web-skills repository. This is a copy of the content of the '/skills/using-ouds-web' folder which must be kept up to date with each library update like other parts of the documentation.
